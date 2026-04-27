@@ -1,0 +1,12 @@
+# Core
+openai>=1.0.0
+
+# Voice (optional - app works without these)
+pyttsx3>=2.90
+SpeechRecognition>=3.10.0
+
+# Optional: for microphone input (voice commands)
+# PyAudio>=0.2.11  # May require system-level install, see README
+
+# Optional: for screenshots on Windows
+# mss>=9.0.0
