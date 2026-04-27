@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - GUI
+Sky AI Assistant - GUI
 Modern chat-style interface built with tkinter.
 """
 import os
@@ -47,7 +47,7 @@ THEMES = {
 }
 
 
-class AtlasGUI:
+class SkyGUI:
     def __init__(self):
         self.config = load_config()
         self.brain = AIBrain()
@@ -226,7 +226,7 @@ class AtlasGUI:
     def _add_welcome_message(self):
         """Add initial welcome message."""
         welcome = (
-            f"Welcome to {APP_NAME}! I'm Atlas, your AI desktop assistant.\n\n"
+            f"Welcome to {APP_NAME}! I'm Sky, your AI desktop assistant.\n\n"
             "I can help you control your computer with natural language. Try:\n"
             '  - "Open Chrome"\n'
             '  - "Search for Python tutorials"\n'
@@ -240,7 +240,7 @@ class AtlasGUI:
                 '\nTip: Add your OpenAI API key in Settings for smarter,\n'
                 'natural language understanding!\n'
             )
-        self._append_message("Atlas", welcome, is_bot=True)
+        self._append_message("Sky", welcome, is_bot=True)
 
     def _append_message(self, sender, message, is_bot=False):
         """Append a message to the chat display."""
@@ -285,7 +285,7 @@ class AtlasGUI:
 
     def _show_response(self, response):
         """Display bot response."""
-        self._append_message("Atlas", response, is_bot=True)
+        self._append_message("Sky", response, is_bot=True)
 
         # Speak response if TTS is available and enabled
         if self.config.get("voice_enabled", True) and self.voice.tts_available:
@@ -498,10 +498,10 @@ class AtlasGUI:
             self.status_var.set(f"AI: {api_status}  |  Voice: {voice_status}")
 
             if theme_var.get() != self.config.get("_prev_theme"):
-                messagebox.showinfo("Theme Changed", "Restart Atlas to apply the new theme.")
+                messagebox.showinfo("Theme Changed", "Restart Sky to apply the new theme.")
 
             settings_win.destroy()
-            self._append_message("Atlas", "Settings saved!", is_bot=True)
+            self._append_message("Sky", "Settings saved!", is_bot=True)
 
         self.config["_prev_theme"] = self.config.get("theme", "dark")
 

@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - AI Brain
+Sky AI Assistant - AI Brain
 Handles natural language understanding and command routing using OpenAI API.
 Falls back to keyword-based command parsing when no API key is configured.
 """
@@ -422,7 +422,7 @@ TOOL_DEFINITIONS = [
     },
 ]
 
-SYSTEM_PROMPT = """You are Atlas, a helpful AI desktop assistant. You can control the user's computer by calling functions.
+SYSTEM_PROMPT = """You are Sky, a helpful AI desktop assistant. You can control the user's computer by calling functions.
 
 You have access to these capabilities:
 - File operations: open, create, delete, move, copy, read files and folders

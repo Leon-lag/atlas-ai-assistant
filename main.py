@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Atlas AI Assistant - Main Entry Point
+Sky AI Assistant - Main Entry Point
 A desktop AI assistant that can control your computer through natural language.
 """
 import sys
@@ -11,14 +11,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
 def main():
-    """Launch Atlas AI Assistant."""
-    from atlas.gui import AtlasGUI
-    app = AtlasGUI()
+    """Launch Sky AI Assistant."""
+    from atlas.gui import SkyGUI
+    app = SkyGUI()
     app.run()
 
 
 def cli():
-    """Run Atlas in CLI mode (no GUI)."""
+    """Run Sky in CLI mode (no GUI)."""
     from atlas.ai_brain import AIBrain
     from atlas.voice import VoiceEngine
 
@@ -26,14 +26,14 @@ def cli():
     voice = VoiceEngine()
 
     print("=" * 50)
-    print("  Atlas AI Assistant - CLI Mode")
+    print("  Sky AI Assistant - CLI Mode")
     print("=" * 50)
     print('Type "help" for commands, "quit" to exit.\n')
 
     if not brain.client:
         print("Note: No OpenAI API key configured. Using keyword mode.")
         print('Set your key: export OPENAI_API_KEY="your-key-here"')
-        print("Or set it in ~/.atlas-ai/config.json\n")
+        print("Or set it in ~/.sky-ai/config.json\n")
     else:
         print("OpenAI API connected!\n")
 
@@ -49,18 +49,18 @@ def cli():
             if not user_input:
                 continue
             if user_input.lower() in ("quit", "exit", "bye", "goodbye"):
-                print("\nAtlas: Goodbye! Have a great day!")
+                print("\nSky: Goodbye! Have a great day!")
                 break
 
             response = brain.process_message(user_input)
-            print(f"\nAtlas: {response}\n")
+            print(f"\nSky: {response}\n")
 
             # Speak short responses
             if voice.tts_available and len(response) < 200:
                 voice.speak(response)
 
         except KeyboardInterrupt:
-            print("\n\nAtlas: Goodbye!")
+            print("\n\nSky: Goodbye!")
             break
         except EOFError:
             break

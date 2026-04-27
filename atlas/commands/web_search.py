@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - Web Search Commands
+Sky AI Assistant - Web Search Commands
 Handles: web searches, opening URLs, getting quick info from the web.
 """
 import webbrowser

@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - System Control Commands
+Sky AI Assistant - System Control Commands
 Handles: volume, brightness, screenshots, system info, shutdown/restart/sleep.
 """
 import os

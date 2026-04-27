@@ -1,18 +1,18 @@
 """
-Atlas AI Assistant - Configuration
+Sky AI Assistant - Configuration
 """
 import os
 import json
 import platform
 
-APP_NAME = "Atlas AI Assistant"
+APP_NAME = "Sky AI Assistant"
 VERSION = "1.0.0"
 
 # Detect OS
 CURRENT_OS = platform.system()  # "Windows", "Linux", "Darwin"
 
 # Config file path
-CONFIG_DIR = os.path.join(os.path.expanduser("~"), ".atlas-ai")
+CONFIG_DIR = os.path.join(os.path.expanduser("~"), ".sky-ai")
 CONFIG_FILE = os.path.join(CONFIG_DIR, "config.json")
 
 DEFAULT_CONFIG = {

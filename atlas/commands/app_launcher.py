@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - App Launcher Commands
+Sky AI Assistant - App Launcher Commands
 Handles: opening applications, closing applications, listing running processes.
 """
 import os

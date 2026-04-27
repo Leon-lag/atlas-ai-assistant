@@ -1,4 +1,4 @@
-# Atlas AI Assistant
+# Sky AI Assistant
 
 A powerful desktop AI assistant that can control almost everything on your computer through natural language. Just tell it what to do!
 
@@ -6,7 +6,7 @@ A powerful desktop AI assistant that can control almost everything on your compu
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## What Can Atlas Do?
+## What Can Sky Do?
 
 - **Open & close applications** - "Open Chrome", "Close Spotify"
 - **File management** - "Create a folder called Projects", "Open my Documents", "Delete old_file.txt"
@@ -15,7 +15,7 @@ A powerful desktop AI assistant that can control almost everything on your compu
 - **Navigate the web** - "Go to github.com", "Search Amazon for headphones"
 - **System info** - "Battery status", "System info"
 - **Voice commands** - Click the mic button and speak!
-- **Smart AI mode** - With an OpenAI API key, Atlas understands complex natural language
+- **Smart AI mode** - With an OpenAI API key, Sky understands complex natural language
 
 ## Quick Start
 
@@ -46,7 +46,7 @@ pip install pyttsx3 SpeechRecognition pyaudio
 > pipwin install pyaudio
 > ```
 
-### 4. Run Atlas
+### 4. Run Sky
 
 ```bash
 # GUI mode (default)
@@ -58,10 +58,10 @@ python main.py --cli
 
 ## Setting Up the AI (Optional but Recommended)
 
-Atlas works out of the box with keyword-based commands. For **much smarter** natural language understanding, add an OpenAI API key:
+Sky works out of the box with keyword-based commands. For **much smarter** natural language understanding, add an OpenAI API key:
 
 ### Option 1: Through the GUI
-1. Open Atlas
+1. Open Sky
 2. Click **Settings**
 3. Paste your OpenAI API key
 4. Click **Save**
@@ -76,7 +76,7 @@ export OPENAI_API_KEY="your-key-here"
 ```
 
 ### Option 3: Config File
-Edit `~/.atlas-ai/config.json`:
+Edit `~/.sky-ai/config.json`:
 ```json
 {
   "openai_api_key": "your-key-here",
@@ -137,7 +137,7 @@ With an API key, you can say things naturally:
 
 ### Voice
 - **Speech-to-text**: Click Mic and speak your command
-- **Text-to-speech**: Atlas reads short responses aloud
+- **Text-to-speech**: Sky reads short responses aloud
 - Works with Google Speech Recognition (requires internet)
 
 ## Project Structure
@@ -166,7 +166,7 @@ atlas-ai-assistant/
 
 ## Configuration
 
-Settings are stored in `~/.atlas-ai/config.json`:
+Settings are stored in `~/.sky-ai/config.json`:
 
 ```json
 {

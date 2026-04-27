@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - Voice Module
+Sky AI Assistant - Voice Module
 Handles speech recognition (mic input) and text-to-speech (output).
 """
 import threading

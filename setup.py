@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="atlas-ai-assistant",
+    name="sky-ai-assistant",
     version="1.0.0",
     description="AI desktop assistant that controls your computer with natural language",
     author="Legacy Studios",
@@ -23,8 +23,8 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "atlas=main:main",
-            "atlas-cli=main:cli",
+            "sky=main:main",
+            "sky-cli=main:cli",
         ],
     },
 )

@@ -11,7 +11,7 @@ build/
 venv/
 ENV/
 *.log
-.atlas-ai/
+.sky-ai/
 *.pyc
 .DS_Store
 Thumbs.db

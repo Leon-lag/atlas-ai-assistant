@@ -1,5 +1,5 @@
 """
-Atlas AI Assistant - File Manager Commands
+Sky AI Assistant - File Manager Commands
 Handles: open files, create files/folders, delete, move, copy, list directory contents.
 """
 import os
