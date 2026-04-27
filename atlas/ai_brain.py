@@ -4,6 +4,7 @@ Handles natural language understanding and command routing using OpenAI API.
 Falls back to keyword-based command parsing when no API key is configured.
 """
 import json
+import os
 import re
 from atlas.config import load_config
 from atlas.commands import file_manager, app_launcher, web_search, system_control
